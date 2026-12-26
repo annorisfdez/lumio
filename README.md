@@ -33,6 +33,16 @@
 
 ---
 
+## Live Motion Preview
+
+<p align="center">
+  <a href="https://annoris.github.io/lumio/">
+    <img src="docs/lumio-demo.gif" alt="Lumio — Visual AI Workflow & Agentic Studio Live Demo" width="100%" />
+  </a>
+</p>
+
+---
+
 ## Overview / Descripción General
 
 **English:** **Lumio** is an end-to-end visual AI application and workflow orchestration platform built to take teams from rapid prototype to production. Its visual studio unifies node-based workflow automation, multi-turn conversational apps, autonomous sandboxed agents, hybrid RAG knowledge pipelines, structured text generation, and LLMOps observability in a single coherent workspace.
