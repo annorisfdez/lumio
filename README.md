@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/lumio/">
-    <img src="https://img.shields.io/badge/Live_Interactive_Demo-annoris.github.io%2Flumio-6366F1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Interactive Demo" />
+  <a href="https://annorisfdez.github.io/lumio/">
+    <img src="https://img.shields.io/badge/Live_Interactive_Demo-annorisfdez.github.io%2Flumio-6366F1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Interactive Demo" />
   </a>
 </p>
 
@@ -26,8 +26,8 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/lumio/">
-    <strong>🚀 Launch Live Interactive Showcase → https://annoris.github.io/lumio/</strong>
+  <a href="https://annorisfdez.github.io/lumio/">
+    <strong>🚀 Launch Live Interactive Showcase → https://annorisfdez.github.io/lumio/</strong>
   </a>
 </p>
 
@@ -36,7 +36,7 @@
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/lumio/">
+  <a href="https://annorisfdez.github.io/lumio/">
     <img src="docs/lumio-demo.gif" alt="Lumio — Visual AI Workflow & Agentic Studio Live Demo" width="100%" />
   </a>
 </p>
@@ -53,7 +53,7 @@
 
 ## Core Modules / Los 6 Módulos Principales
 
-Explore every module live (in Dark & Light themes, ES/EN) inside the **[Interactive Showcase](https://annoris.github.io/lumio/)**:
+Explore every module live (in Dark & Light themes, ES/EN) inside the **[Interactive Showcase](https://annorisfdez.github.io/lumio/)**:
 
 | Module | English Overview | Descripción en Español |
 | --- | --- | --- |
@@ -69,13 +69,13 @@ Explore every module live (in Dark & Light themes, ES/EN) inside the **[Interact
 ## Visual Preview / Vista Previa
 
 <p align="center">
-  <a href="https://annoris.github.io/lumio/">
+  <a href="https://annorisfdez.github.io/lumio/">
     <img src="site/screenshots/dark/Workflow@2x.png" alt="Lumio Visual Workflow Studio" width="48%" />
     <img src="site/screenshots/dark/Agent@2x.png" alt="Lumio Autonomous Sandboxed Agent" width="48%" />
   </a>
 </p>
 <p align="center">
-  <a href="https://annoris.github.io/lumio/">
+  <a href="https://annorisfdez.github.io/lumio/">
     <img src="site/screenshots/dark/Chatflow@2x.png" alt="Lumio Chatflow Orchestration" width="48%" />
     <img src="site/screenshots/dark/Pipeline@2x.png" alt="Lumio Hybrid RAG Pipeline" width="48%" />
   </a>
@@ -99,10 +99,10 @@ Explore every module live (in Dark & Light themes, ES/EN) inside the **[Interact
 ## About This Repository / Acerca de Este Repositorio
 
 > **Curated Public Showcase Repository**  
-> This repository publishes Lumio's **curated public documentation, brand assets, GitHub Pages deployment workflow, and interactive live showcase** (`site/`), rather than the entire internal multi-service monorepo. This keeps the public repository lightweight, fast to clone, and directly browsable via GitHub Pages at **[https://annoris.github.io/lumio/](https://annoris.github.io/lumio/)**.
+> This repository publishes Lumio's **curated public documentation, brand assets, GitHub Pages deployment workflow, and interactive live showcase** (`site/`), rather than the entire internal multi-service monorepo. This keeps the public repository lightweight, fast to clone, and directly browsable via GitHub Pages at **[https://annorisfdez.github.io/lumio/](https://annorisfdez.github.io/lumio/)**.
 >
 > **Repositorio Público Curado**  
-> Este repositorio publica de forma curada la **documentación oficial, activos de marca, flujo de despliegue en GitHub Pages y la demo interactiva en vivo** (`site/`), en lugar de subir todo el monorepo interno multiservicio. De esta forma se mantiene ligero, limpio y accesible instantáneamente en **[https://annoris.github.io/lumio/](https://annoris.github.io/lumio/)**.
+> Este repositorio publica de forma curada la **documentación oficial, activos de marca, flujo de despliegue en GitHub Pages y la demo interactiva en vivo** (`site/`), en lugar de subir todo el monorepo interno multiservicio. De esta forma se mantiene ligero, limpio y accesible instantáneamente en **[https://annorisfdez.github.io/lumio/](https://annorisfdez.github.io/lumio/)**.
 
 ### Repository Layout
 
@@ -127,7 +127,7 @@ lumio/
 ## Run the Showcase Locally / Ejecutar la Demo en Local
 
 ```bash
-git clone https://github.com/annoris/lumio.git
+git clone https://github.com/annorisfdez/lumio.git
 cd lumio
 npx serve site
 # Open http://localhost:3000
