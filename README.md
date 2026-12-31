@@ -1,143 +1,156 @@
-<p align="center">
-  <img src="site/logo/lumio-logo.svg" alt="Lumio" width="240" />
-</p>
+<div align="center">
+  <img src="./site/logo/lumio-logo.svg" alt="Lumio Logo" width="220" />
 
-<h1 align="center">Lumio — Visual AI App &amp; Workflow Platform</h1>
+  <h1>Lumio — Visual AI App &amp; Workflow Orchestration Studio</h1>
 
-<p align="center">
-  <strong>Production-ready AI Orchestration for Visual Workflows, Chatflows, Chatbots, Autonomous Sandboxed Agents, Hybrid RAG Pipelines &amp; Text Generation.</strong><br />
-  <em>Plataforma open-source de orquestación de IA para diseñar, depurar y desplegar flujos visuales, agentes autónomos, RAG híbrido y chatbots listos para producción.</em>
-</p>
+  <p>
+    <strong>A visual AI orchestration platform unifying node-based workflows, stateful chatflows, autonomous sandboxed agents, hybrid RAG pipelines, chatbots, and a prompt IDE in a single workspace.</strong>
+  </p>
 
-<p align="center">
-  <a href="https://annorisfdez.github.io/lumio/">
-    <img src="https://img.shields.io/badge/Live_Interactive_Demo-annorisfdez.github.io%2Flumio-6366F1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Interactive Demo" />
-  </a>
-</p>
+  <p>
+    <a href="https://annorisfdez.github.io/lumio/">
+      <img src="https://img.shields.io/badge/Live%20Demo-annorisfdez.github.io%2Flumio-6366F1?style=for-the-badge&labelColor=0D0F1A" alt="Live Demo" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/annorisfdez/lumio">
+      <img src="https://img.shields.io/badge/GitHub-annorisfdez%2Flumio-10B981?style=for-the-badge&labelColor=0D0F1A" alt="GitHub Repository" />
+    </a>
+  </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
-  <img src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white" alt="React 19" />
-  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python_%2F_Flask-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python / Flask" />
-  <img src="https://img.shields.io/badge/Go_Sandbox-Runtime-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go Sandbox" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4" />
-  <img src="https://img.shields.io/badge/Open_Source-Apache_2.0-10B981?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
-</p>
-
-<p align="center">
-  <a href="https://annorisfdez.github.io/lumio/">
-    <strong>🚀 Launch Live Interactive Showcase → https://annorisfdez.github.io/lumio/</strong>
-  </a>
-</p>
+  <p>
+    <img src="https://img.shields.io/badge/Next.js-16-0D0F1A?style=for-the-badge&logo=nextdotjs&logoColor=F8FAFC" alt="Next.js 16" />
+    <img src="https://img.shields.io/badge/React-19-0D0F1A?style=for-the-badge&logo=react&logoColor=38BDF8" alt="React 19" />
+    <img src="https://img.shields.io/badge/Python%20%2F%20Flask-3.12-3776AB?style=for-the-badge&logo=python&logoColor=F8FAFC" alt="Python / Flask" />
+    <img src="https://img.shields.io/badge/Go-Sandbox%20Runtime-00ADD8?style=for-the-badge&logo=go&logoColor=F8FAFC" alt="Go Sandbox" />
+    <img src="https://img.shields.io/badge/License-Apache%202.0-10B981?style=for-the-badge&labelColor=0D0F1A" alt="Apache 2.0 License" />
+  </p>
+</div>
 
 ---
 
-## Live Motion Preview
-
-<p align="center">
+<div align="center">
   <a href="https://annorisfdez.github.io/lumio/">
-    <img src="docs/lumio-demo.gif" alt="Lumio — Visual AI Workflow & Agentic Studio Live Demo" width="100%" />
+    <img src="./docs/lumio-demo.gif" alt="Lumio animated walkthrough of visual AI workflows, agents, and RAG pipelines" width="100%" />
   </a>
-</p>
+  <br />
+  <sub><em>Interactive live showcase — <a href="https://annorisfdez.github.io/lumio/">open the Lumio studio preview</a>.</em></sub>
+</div>
 
 ---
 
-## Overview / Descripción General
+## What It Does
 
-**English:** **Lumio** is an end-to-end visual AI application and workflow orchestration platform built to take teams from rapid prototype to production. Its visual studio unifies node-based workflow automation, multi-turn conversational apps, autonomous sandboxed agents, hybrid RAG knowledge pipelines, structured text generation, and LLMOps observability in a single coherent workspace.
-
-**Español:** **Lumio** es una plataforma integral de desarrollo visual y orquestación de aplicaciones de IA diseñada para llevar equipos desde el prototipo hasta producción. Su estudio visual integra automatización por nodos, aplicaciones conversacionales con memoria, agentes autónomos en sandbox aislado, pipelines RAG híbridos, generación de texto estructurado y observabilidad LLMOps en un solo entorno.
+**Lumio** is an end-to-end visual AI application and workflow orchestration platform designed to take teams from rapid prototype to production. Its public showcase lets visitors interactively explore six core studio modules — **Workflow**, **Chatflow**, **Chatbot**, **Agent**, **RAG Pipeline**, and **Text Generator** — in both Dark and Light themes with bilingual **ES/EN** switching and a 60 FPS canvas background.
 
 ---
 
-## Core Modules / Los 6 Módulos Principales
+## What Problem It Solves
 
-Explore every module live (in Dark & Light themes, ES/EN) inside the **[Interactive Showcase](https://annorisfdez.github.io/lumio/)**:
-
-| Module | English Overview | Descripción en Español |
-| --- | --- | --- |
-| **1. Workflow** | Visual node-based DAG canvas for deterministic & AI-assisted pipelines with branching, iteration, HTTP/tool calls, code execution, and structured JSON outputs. | Lienzo visual por nodos para flujos deterministas y asistidos por IA con ramificación condicional, iteraciones, llamadas a APIs/herramientas y salidas estructuradas. |
-| **2. Chatflow** | Stateful conversational workflow orchestration with conversation variables, multi-turn memory, streaming responses, and branching dialogue logic. | Orquestación conversacional avanzada con variables de sesión, memoria multi-turno, streaming en tiempo real y lógica de diálogo ramificada. |
-| **3. Chatbot** | Turnkey conversational AI assistants connected to knowledge bases, custom system prompts, citation controls, and embeddable web widgets. | Asistentes conversacionales listos para producción conectados a bases de conocimiento, prompts configurables, citas verificables y widgets embebibles. |
-| **4. Agent** | Autonomous reasoning agents equipped with isolated Go sandbox execution, tool calling, file operations, and MCP / custom API integrations. | Agentes autónomos con razonamiento paso a paso, ejecución segura en sandbox aislado (Go), uso de herramientas, manejo de archivos e integración MCP/API. |
-| **5. RAG Pipeline** | End-to-end knowledge ingestion, semantic chunking, vector + full-text hybrid search, reranking, and document lifecycle management. | Pipeline completo de ingesta de documentos, segmentación semántica, búsqueda híbrida (vectorial + texto completo), reranking y gestión de conocimiento. |
-| **6. Text Generator** | Prompt IDE & single-turn generation studio for high-throughput copywriting, classification, extraction, translation, and side-by-side model evaluation. | Prompt IDE y generador de texto de alta velocidad para redacción, clasificación, extracción estructurada, traducción y comparación entre modelos LLM. |
+Building production AI apps usually means stitching together brittle scripts, separate vector databases, ad-hoc prompt notebooks, and disconnected chat interfaces with no unified observability. **Lumio** solves this by consolidating DAG orchestration, multi-turn memory, isolated Go agent execution, hybrid retrieval, and execution tracing into one coherent visual platform.
 
 ---
 
-## Visual Preview / Vista Previa
+## Who It's For
 
-<p align="center">
-  <a href="https://annorisfdez.github.io/lumio/">
-    <img src="site/screenshots/dark/Workflow@2x.png" alt="Lumio Visual Workflow Studio" width="48%" />
-    <img src="site/screenshots/dark/Agent@2x.png" alt="Lumio Autonomous Sandboxed Agent" width="48%" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://annorisfdez.github.io/lumio/">
-    <img src="site/screenshots/dark/Chatflow@2x.png" alt="Lumio Chatflow Orchestration" width="48%" />
-    <img src="site/screenshots/dark/Pipeline@2x.png" alt="Lumio Hybrid RAG Pipeline" width="48%" />
-  </a>
-</p>
+- **Product and engineering teams** building AI copilots, internal automation pipelines, and RAG-powered assistants.
+- **Small and medium businesses** automating customer support, lead qualification, and document processing workflows.
+- **AI developers and architects** studying visual node-based DAG orchestration, sandboxed tool calling, and dual-theme static showcase engineering.
 
 ---
 
-## Architecture & Tech Stack / Arquitectura y Stack Tecnológico
+## Key Features
 
-| Layer | Technologies |
-| --- | --- |
-| **Frontend Studio** | Next.js 16, React 19, TypeScript, Tailwind CSS 4 |
-| **Orchestration Backend** | Python, Flask, REST & Streaming SSE APIs, Celery Workers |
-| **Autonomous Agent Runtime** | Go Isolated Execution Sandbox, Tool & MCP Connectors |
-| **Knowledge & Retrieval (RAG)** | Hybrid Vector + Full-Text Search, Reranking, Document ETL |
+- **Visual Workflow Canvas (`Workflow`):** Node-based DAG editor for deterministic and LLM-assisted pipelines with branching, iteration, HTTP/tool calls, code execution, and structured JSON outputs.
+- **Stateful Chatflow Orchestration (`Chatflow`):** Multi-turn conversational flows supporting session variables, dialogue memory, streaming SSE responses, and conditional routing.
+- **Turnkey Chatbots (`Chatbot`):** Configurable conversational assistants connected to knowledge bases with custom system prompts, citation controls, and embeddable web widgets.
+- **Autonomous Sandboxed Agents (`Agent`):** Reasoning agents backed by an isolated **Go execution sandbox**, file operations, tool calling, and MCP / custom API integrations.
+- **Hybrid RAG Pipeline (`RAG Pipeline`):** End-to-end document ingestion, semantic chunking, vector + full-text hybrid search, reranking, and document lifecycle management.
+- **Prompt IDE & Text Generator (`Text Generator`):** High-throughput single-turn studio for drafting, classification, extraction, translation, and side-by-side LLM evaluation.
+- **Dual-Theme Bilingual Showcase (`site/`):** Zero-dependency static web preview featuring high-DPI (`@2x`) Dark and Light mode screenshots, smooth 60 FPS canvas visuals, and instant ES/EN switching.
+
+---
+
+## Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| **Frontend Studio** | Next.js 16, React 19, TypeScript 5, Tailwind CSS 4 |
+| **Orchestration Backend** | Python 3.12, Flask, REST & Streaming SSE APIs, Celery Workers |
+| **Agent Execution Runtime** | Go Isolated Sandbox, Tool Calling & MCP Connectors |
+| **Knowledge & Retrieval** | Hybrid Vector + Full-Text Search, Reranking, Document ETL |
 | **Observability & LLMOps** | Execution Traces, Token & Latency Metrics, Prompt Versioning |
-| **Live Showcase** | Zero-dependency Static Web App (HTML5, CSS3, ES6+, Canvas 60fps, Dual Theme & ES/EN i18n) deployed via GitHub Pages |
+| **Live Showcase** | Static HTML5, CSS3, ES6+, 60 FPS Canvas on GitHub Pages |
 
 ---
 
-## About This Repository / Acerca de Este Repositorio
+## Live Demo
 
-> **Curated Public Showcase Repository**  
-> This repository publishes Lumio's **curated public documentation, brand assets, GitHub Pages deployment workflow, and interactive live showcase** (`site/`), rather than the entire internal multi-service monorepo. This keeps the public repository lightweight, fast to clone, and directly browsable via GitHub Pages at **[https://annorisfdez.github.io/lumio/](https://annorisfdez.github.io/lumio/)**.
->
-> **Repositorio Público Curado**  
-> Este repositorio publica de forma curada la **documentación oficial, activos de marca, flujo de despliegue en GitHub Pages y la demo interactiva en vivo** (`site/`), en lugar de subir todo el monorepo interno multiservicio. De esta forma se mantiene ligero, limpio y accesible instantáneamente en **[https://annorisfdez.github.io/lumio/](https://annorisfdez.github.io/lumio/)**.
+Explore the live interactive showcase here: **[https://annorisfdez.github.io/lumio/](https://annorisfdez.github.io/lumio/)**
 
-### Repository Layout
-
-```text
-lumio/
-├── README.md                      # Project overview & bilingual showcase documentation
-├── LICENSE                        # Open-source license
-├── AUTHORS                        # Project authors
-├── SECURITY.md                    # Security policy
-├── CONTRIBUTING.md                # Contribution guidelines
-├── .github/workflows/pages.yml    # Automated GitHub Pages deployment workflow
-└── site/                          # Live interactive showcase published to GitHub Pages
-    ├── index.html                 # Interactive Lumio Studio showcase (ES/EN, Dark/Light)
-    ├── lumio-preview.css          # Obsidian glassmorphic styling
-    ├── lumio-preview.js           # Interactive module switcher, 60fps canvas & i18n engine
-    ├── logo/                      # Official Lumio SVG brand marks
-    └── screenshots/               # High-DPI (@2x) dark & light screenshots for all 6 modules
-```
+**What to try:**
+1. Switch between all six studio modules (**Workflow**, **Chatflow**, **Chatbot**, **Agent**, **RAG Pipeline**, and **Text Generator**) to inspect each interface at high DPI.
+2. Toggle between **Dark** and **Light** obsidian glassmorphic themes to verify visual hierarchy across both modes.
+3. Flip the language switcher between **EN** and **ES** to experience instant client-side localization.
 
 ---
 
-## Run the Showcase Locally / Ejecutar la Demo en Local
+## How to Install & Run Locally
+
+This public repository hosts Lumio's curated documentation, brand assets, high-DPI screenshots, and the live static showcase inside `site/`.
 
 ```bash
 git clone https://github.com/annorisfdez/lumio.git
 cd lumio
 npx serve site
-# Open http://localhost:3000
 ```
+
+Open `http://localhost:3000` in your browser to browse the interactive showcase locally.
 
 ---
 
-## Governance & License / Gobernanza y Licencia
+## Key Screenshots
 
-- **Contributing:** [CONTRIBUTING.md](./CONTRIBUTING.md)
-- **Security Policy:** [SECURITY.md](./SECURITY.md)
-- **Authors:** [AUTHORS](./AUTHORS)
-- **License:** [LICENSE](./LICENSE)
+### Dark Theme Studio Modules
+
+| Workflow Canvas (`Workflow@2x.png`) | Autonomous Sandboxed Agent (`Agent@2x.png`) |
+| :---: | :---: |
+| <img src="./site/screenshots/dark/Workflow@2x.png" alt="Lumio Dark Theme Workflow Studio" width="420" /> | <img src="./site/screenshots/dark/Agent@2x.png" alt="Lumio Dark Theme Autonomous Agent" width="420" /> |
+
+| Chatflow Orchestration (`Chatflow@2x.png`) | Hybrid RAG Pipeline (`Pipeline@2x.png`) |
+| :---: | :---: |
+| <img src="./site/screenshots/dark/Chatflow@2x.png" alt="Lumio Dark Theme Chatflow" width="420" /> | <img src="./site/screenshots/dark/Pipeline@2x.png" alt="Lumio Dark Theme RAG Pipeline" width="420" /> |
+
+| Turnkey Chatbot (`Chatbot@2x.png`) | Text Generator & Prompt IDE (`TextGenerator@2x.png`) |
+| :---: | :---: |
+| <img src="./site/screenshots/dark/Chatbot@2x.png" alt="Lumio Dark Theme Chatbot" width="420" /> | <img src="./site/screenshots/dark/TextGenerator@2x.png" alt="Lumio Dark Theme Text Generator" width="420" /> |
+
+### Light Theme Studio Comparison
+
+| Workflow Canvas (Light) | Autonomous Agent (Light) |
+| :---: | :---: |
+| <img src="./site/screenshots/light/Workflow@2x.png" alt="Lumio Light Theme Workflow Studio" width="420" /> | <img src="./site/screenshots/light/Agent@2x.png" alt="Lumio Light Theme Autonomous Agent" width="420" /> |
+
+| Hybrid RAG Pipeline (Light) | Turnkey Chatbot (Light) |
+| :---: | :---: |
+| <img src="./site/screenshots/light/Pipeline@2x.png" alt="Lumio Light Theme RAG Pipeline" width="420" /> | <img src="./site/screenshots/light/Chatbot@2x.png" alt="Lumio Light Theme Chatbot" width="420" /> |
+
+---
+
+## What I Learned Building It
+
+- **Designing coherent multi-mode UI systems:** Maintaining clear information density and visual rhythm across six distinct AI workflows in both Dark and Light palettes.
+- **Curating public showcase repositories:** Packaging documentation, brand marks, and a fast static demo inside `site/` so visitors can explore the full product without cloning a heavy multi-service monorepo.
+- **High-DPI responsive asset delivery:** Organizing `@2x` screenshots and lightweight SVG marks for sharp rendering on Retina displays with fast GitHub Pages load times.
+- **Client-side internationalization:** Structuring zero-dependency ES/EN switching cleanly alongside theme persistence and smooth canvas animation.
+
+---
+
+## Project Status & Future Improvements
+
+**Current status:** Live, responsive, and deployed on GitHub Pages with automated workflow publishing, dual Dark/Light themes, ES/EN i18n, and all six studio modules documented.
+
+**Planned improvements:**
+- Interactive clickable node tooltips inside each module preview.
+- Side-by-side Dark vs. Light image comparison slider inside the live showcase.
+- Expanded sample workflow blueprints for support triage, lead qualification, and document Q&A.
+- Enhanced keyboard shortcuts and reduced-motion preferences for the ambient canvas.
